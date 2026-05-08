@@ -1,0 +1,13 @@
+tensorflow
+opencv-python
+Pillow
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+xgboost
+imagehash
+albumentations
+wandb
+tqdm
